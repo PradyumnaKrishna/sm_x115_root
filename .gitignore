@@ -1,0 +1,44 @@
+# Local build output
+.DS_Store
+*.o
+*.d
+build/
+target/
+__pycache__/
+*.pyc
+*.apk
+*.aab
+*.idsig
+
+# Device evidence and firmware images
+artifacts/
+captures/
+logs/
+*.log
+*.log.*
+*.trace
+*.pcap
+*.pcapng
+*.har
+bugreport-*.zip
+tombstone_[0-9]*
+*.img
+*.img.lz4
+*.tar.md5
+
+# Local settings, signing keys, and ADB credentials
+.env
+.env.*
+!.env.example
+local.properties
+keystore.properties
+secrets.properties
+adbkey
+adbkey.pub
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pk8
+*.key
+*.pem

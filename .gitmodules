@@ -1,0 +1,6 @@
+[submodule "ksu/upstream"]
+	path = ksu/upstream
+	url = https://github.com/tiann/KernelSU.git
+[submodule "app/upstream"]
+	path = app/upstream
+	url = https://github.com/woshigenm/CVE-2026-98260.git
